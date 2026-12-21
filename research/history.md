@@ -162,6 +162,22 @@ Released as `airq025.zip`.
 Released as `airq100.zip`.
 
 
+## AirQuake Level Sources (Maps)
+
+Released as `airmaps.zip`.
+
+Contents:
+
+```text
+-rw-rw-r--  0 0      0       42095 18 Oct  1997 AIR1.MAP
+-rw-rw-r--  0 0      0      518882 23 Nov  1997 AIR2.MAP
+-rw-rw-r--  0 0      0      228909 28 Nov  1997 AIRCITY.MAP
+-rw-rw-r--  0 0      0       99181  8 Nov  1997 AIR3.MAP
+-rw-rw-r--  0 0      0         463 12 Oct  1997 AIRMAPS.TXT
+-rw-rw-r--  0 0      0      153379 25 Nov  1997 AIR4.MAP
+```
+
+
 ## AirQuake Levels
 
 Released as `airlv1.zip`.
