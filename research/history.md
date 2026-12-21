@@ -8,6 +8,20 @@ Reconstructed history of AirQuake.
 1. http://www.student.oulu.fi/~ikeranen/quake/
 2. [http://www.planetquake.com/ikq/airquake.htm](https://web.archive.org/web/19980113012832/http://www.planetquake.com/ikq/airquake.htm) (archived)
 
+## Test Build 5
+
+Released as `airq005.zip`.
+
+Contents:
+
+```text
+-rw-rw-r--  0 0      0         498  3 Dec  1997 FILE_ID.DIZ
+-rw-rw-r--  0 0      0        5698 25 Jul  1997 AIRQUAKE.TXT
+-rw-rw-r--  0 0      0        4192 25 Jul  1997 SPECS.TXT
+-rw-rw-r--  0 0      0         152 18 Jul  1997 AUTOEXEC.CFG
+-rw-rw-r--  0 0      0     1845393 26 Jul  1997 PAK0.PAK
+```
+
 ## Test Build 7
 
 Released as `airq007.zip`.
@@ -60,3 +74,27 @@ Released as `airq018.zip`.
 ## Test Build 19
 
 Released as `airq019.zip`.
+
+## Test Build 20
+
+Released as `airq020.zip`.
+
+## Test Build 21
+
+Released as `airq021.zip`.
+
+## Test Build 22
+
+Released as `airq022.zip`.
+
+## Test Build 23
+
+Released as `airq023.zip`.
+
+## Test Build 24
+
+Released as `airq024.zip`.
+
+## Test Build 25
+
+Released as `airq025.zip`.

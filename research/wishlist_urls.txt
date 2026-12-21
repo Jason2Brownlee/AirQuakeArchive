@@ -40,3 +40,72 @@ http://www.bluesnews.com/files/patches/tcs/airq019.zip
 http://www.gamers.org/pub/games/idgames2/planetquake/airq019.zip
 http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq019.zip
 http://www.pangea.ca/~christ/quake/airq019.zip
+
+# airq020.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq020.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq020.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq020.zip
+http://www.bluesnews.com/files/patches/tcs/airq020.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq020.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq020.zip
+
+# airq021.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq021.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq021.zip
+ftp://ftp.dataforce.net/pub/Quake/Patches/AirQuake/airq021.zip
+http://bluesnews.com/files/patches/tcs/airq021.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq021.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq021.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq021.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq021.zip
+http://www.bluesnews.com/files/patches/tcs/airq021.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq021.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq021.zip
+
+# airq022.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq022.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq022.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq022.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq022.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq022.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq022.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq022.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq022.zip
+
+# airq023.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq023.zip
+ftp://ftp.warzone.com/pub/quake/total_conversions/airquake/airq023.zip
+http://bluesnews.com/files/patches/tcs/airq023.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq023.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq023.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq023.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq023.zip
+http://www.bluesnews.com/files/patches/tcs/airq023.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq023.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq023.zip
+
+# airq024.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq024.zip
+http://bluesnews.com/files/patches/tcs/airq024.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq024.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq024.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq024.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq024.zip
+http://quake.ccl.ru/files/airq024.zip
+http://quake.perm.ru/files/airq024.zip
+http://www.bluesnews.com/files/patches/tcs/airq024.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq024.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq024.zip
+
+# airq025.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq025.zip
+ftp://ftp.dataforce.net/pub/Quake/Patches/AirQuake/airq025.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq025.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq025.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq025.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq025.zip
+http://quake.ccl.ru/files/airq025.zip
+http://quake.perm.ru/files/airq025.zip
+http://www.bluesnews.com/files/patches/tcs/airq025.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq025.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq025.zip

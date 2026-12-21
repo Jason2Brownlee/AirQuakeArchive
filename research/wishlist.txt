@@ -5,13 +5,18 @@ airq016.zip
 airq017.zip
 airq018.zip
 airq019.zip
+airq020.zip
+airq021.zip
+airq022.zip
+airq023.zip
+airq024.zip
+airq025.zip
 
 # guesses
 airq001.zip
 airq002.zip
 airq003.zip
 airq004.zip
-airq005.zip
 airq006.zip
 airq008.zip
 airq009.zip
