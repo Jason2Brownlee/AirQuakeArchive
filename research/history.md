@@ -157,6 +157,29 @@ Released as `airq024p.zip`.
 
 Released as `airq025.zip`.
 
+## v1.00
+
+Released as `airq100.zip`.
+
+Contents:
+
+```text
+-rw-rw-r--  0 0      0     9638301 30 Nov  1997 PAK0.PAK
+-rw-rw-r--  0 0      0      479396  1 Dec  1997 PROGS.DAT
+-rw-rw-r--  0 0      0         714 20 Nov  1997 AQALIAS.CFG
+-rw-rw-r--  0 0      0         352 20 Nov  1997 AUTOEXEC.CFG
+-rw-rw-r--  0 0      0       16581  9 Nov  1997 SPECS.TXT
+-rw-rw-r--  0 0      0       26097 30 Nov  1997 AIRQUAKE.TXT
+-rw-rw-r--  0 0      0         345  9 Nov  1997 QUAKE.RC
+-rw-rw-r--  0 0      0        2886  9 Nov  1997 AIR2.TXT
+-rw-rw-r--  0 0      0        3115  5 Oct  1997 AIRCITY.TXT
+-rw-rw-r--  0 0      0          18 15 Oct  1997 MAP00.CFG
+-rw-rw-r--  0 0      0          18 15 Oct  1997 MAP01.CFG
+-rw-rw-r--  0 0      0          18 15 Oct  1997 MAP02.CFG
+-rw-rw-r--  0 0      0          21 15 Oct  1997 MAP03.CFG
+-rw-rw-r--  0 0      0        5368 20 Nov  1997 AIRSAY.RC
+```
+
 
 
 
