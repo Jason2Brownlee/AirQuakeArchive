@@ -238,6 +238,11 @@ Contents:
 -rw-rw-r--  0 0      0      479524 10 Dec  1997 PROGS.DAT
 ```
 
+## v1.01 Source
+
+Released as `aqsource.zip`.
+
+
 ## v1.02
 
 Released as `airq102.zip`.
@@ -268,6 +273,10 @@ drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
 -rw-rw-r--  0 0      0          69 19 Dec  1998 waq.bat
 ```
 
+## v1.02 Source
+
+Released as `aqsource.zip`.
+
 
 ## v1.03p
 
@@ -280,3 +289,70 @@ Contents:
 -rw-rw-r--  0 0      0       24467 18 Oct  1999 AIRQUAKE.TXT
 ```
 
+## v1.03 Source
+
+Released as `aqsource.zip`.
+
+Contents of `aqsource.zip`:
+
+```text
+-rw-rw-r--  0 0      0        4844 10 Dec  1997 XWALL.QC
+-rw-rw-r--  0 0      0       13822 18 Dec  1998 AC.QC
+-rw-rw-r--  0 0      0        6724  8 Nov  1997 ACDRONE.QC
+-rw-rw-r--  0 0      0        9197  8 Nov  1997 ACDRONE2.QC
+-rw-rw-r--  0 0      0       29398  5 Nov  1997 ACGUNS.QC
+-rw-rw-r--  0 0      0       15525  5 Nov  1997 ACITEMS.QC
+-rw-rw-r--  0 0      0        1519  4 Aug  1997 ACSTART.QC
+-rw-rw-r--  0 0      0        7606 27 Nov  1997 ADMIN.QC
+-rw-rw-r--  0 0      0       15165 30 Nov  1997 AI.QC
+-rw-rw-r--  0 0      0       15521  3 Sep  1997 AIQC.BAK
+-rw-rw-r--  0 0      0        9267  1 Dec  1997 AIRMISC.QC
+-rw-rw-r--  0 0      0        6992 19 Dec  1998 AMG.QC
+-rw-rw-r--  0 0      0        1697 26 Sep  1996 AMTEST.QC
+-rw-rw-r--  0 0      0         798 19 Oct  1999 aqsource.txt
+-rw-rw-r--  0 0      0        3114 25 Aug  1997 BUTTONS.QC
+-rw-rw-r--  0 0      0       36864 18 Oct  1999 CLIENT.QC
+-rw-rw-r--  0 0      0        8847 30 Nov  1997 COMBAT.QC
+-rw-rw-r--  0 0      0        9999 18 Dec  1998 CONTROL.QC
+-rw-rw-r--  0 0      0       19655 18 Dec  1998 DEFS.QC
+-rw-rw-r--  0 0      0       17927 10 Sep  1997 DOORS.QC
+-rw-rw-r--  0 0      0        1262 30 Aug  1997 DUMMY.QC
+-rw-rw-r--  0 0      0        2723 15 Oct  1997 EGROUND.QC
+-rw-rw-r--  0 0      0        7045  8 Nov  1997 EHMMV.QC
+-rw-rw-r--  0 0      0        5388  8 Nov  1997 EMSAM.QC
+-rw-rw-r--  0 0      0        9279 20 Nov  1997 ETANK.QC
+-rw-rw-r--  0 0      0        3440  3 Sep  1997 FIGHT.QC
+-rw-rw-r--  0 0      0         141 26 Sep  1996 FLAG.QC
+-rw-rw-r--  0 0      0       16111 18 Oct  1999 GROUND.QC
+-rw-rw-r--  0 0      0        5560  5 Sep  1997 GROUND.ZZ
+-rw-rw-r--  0 0      0        6849 30 Nov  1997 GROUND1.QC
+-rw-rw-r--  0 0      0        9053 30 Nov  1997 GROUND2.QC
+-rw-rw-r--  0 0      0        9359 30 Nov  1997 GROUND3.QC
+-rw-rw-r--  0 0      0       10158 18 Dec  1998 GROUND4.QC
+-rw-rw-r--  0 0      0        3971 30 Nov  1997 HE.QC
+-rw-rw-r--  0 0      0       17803  8 Nov  1997 HEDRONE.QC
+-rw-rw-r--  0 0      0        9303 20 Nov  1997 HELO1.QC
+-rw-rw-r--  0 0      0       29864 24 Jul  1997 ITEMS.QC
+-rw-rw-r--  0 0      0       18889 28 Nov  1997 MISC.QC
+-rw-rw-r--  0 0      0        8996 26 Sep  1996 MODELS.QC
+-rw-rw-r--  0 0      0        5041  5 Sep  1997 MONSTERS.QC
+-rw-rw-r--  0 0      0        6493 18 Oct  1999 PLANE.QC
+-rw-rw-r--  0 0      0        7955  5 Nov  1997 PLANE1.QC
+-rw-rw-r--  0 0      0        8415 13 Sep  1997 PLANE1O.QC
+-rw-rw-r--  0 0      0        7074  1 Nov  1997 PLANE2.QC
+-rw-rw-r--  0 0      0        7414  5 Nov  1997 PLANE3.QC
+-rw-rw-r--  0 0      0        7728  1 Dec  1997 PLANE4.QC
+-rw-rw-r--  0 0      0        7156  1 Nov  1997 PLANE5.QC
+-rw-rw-r--  0 0      0        8071 31 Aug  1997 PLATS.QC
+-rw-rw-r--  0 0      0       18779 17 Sep  1997 PLAYER.QC
+-rw-rw-r--  0 0      0        2598 18 Oct  1999 PROGDEFS.H
+-rw-rw-r--  0 0      0         529 27 Nov  1997 PROGS.SRC
+-rw-rw-r--  0 0      0       10161 30 Nov  1997 RAD.QC
+-rw-rw-r--  0 0      0        5044  9 Nov  1997 SAM.QC
+-rw-rw-r--  0 0      0         450 26 Sep  1996 SPRITES.QC
+-rw-rw-r--  0 0      0        6062 26 Sep  1996 SUBS.QC
+-rw-rw-r--  0 0      0       17110 18 Dec  1998 TRIGGERS.QC
+-rw-rw-r--  0 0      0       17937 20 Nov  1997 WEAPONS.QC
+-rw-rw-r--  0 0      0       19459 30 Nov  1997 WORLD.QC
+-rw-rw-r--  0 0      0        6394 19 Dec  1998 AAG.QC
+```
