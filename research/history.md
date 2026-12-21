@@ -232,3 +232,15 @@ drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
 -rw-rw-r--  0 0      0          69 19 Dec  1998 waq.bat
 ```
 
+
+## v1.03p
+
+Released as `airq103p.zip`.
+
+Contents:
+
+```text
+-rw-rw-r--  0 0      0      480388 18 Oct  1999 PROGS.DAT
+-rw-rw-r--  0 0      0       24467 18 Oct  1999 AIRQUAKE.TXT
+```
+
