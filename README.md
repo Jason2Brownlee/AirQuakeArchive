@@ -28,8 +28,14 @@ Release Date | File | Description
 1997???? | airq020.zip | Test Build 20
 1997???? | airq021.zip<br>[airq021_repack.zip](bin/airq021_repack.zip) | Test Build 21
 1997???? | airq022.zip | Test Build 22
+1997???? | airq022a.zip | Test Build 22a
 1997???? | airq023.zip | Test Build 23
+1997???? | airq023a.zip | Test Build 23a
+1997???? | airq023b.zip | Test Build 23b
 19971021 | airq024.zip<br>[airq024_repack.zip](bin/airq024_repack.zip) | Test Build 24
+1997???? | airq024a.zip | Test Build 24a
+1997???? | airq024b.zip | Test Build 24b
+1997???? | airq024p.zip | Test Build 24p
 1997???? | airq025.zip | Test Build 25
 
 * **Date Format**: YYYY-MM-DD for easy sorting.

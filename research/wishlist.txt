@@ -8,8 +8,14 @@ airq019.zip
 airq020.zip
 airq021.zip
 airq022.zip
+airq022a.zip
 airq023.zip
+airq023a.zip
+airq023b.zip
 airq024.zip
+airq024a.zip
+airq024b.zip
+airq024p.zip
 airq025.zip
 
 # guesses
