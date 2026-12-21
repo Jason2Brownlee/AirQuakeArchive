@@ -1,0 +1,43 @@
+# AirQuake Archive
+
+The goal of this project is to archive **all versions** of **AirQuake**.
+
+## About
+
+AirQuake is a total conversion mod for Quake developed by _Iikka Keränen_ that transforms the first-person shooter into a military vehicle combat and dogfighting game featuring pilotable aircraft, tanks, and other land, sea, and air vehicles.
+
+This project seeks to (1) **locate**, (2) **archive**, and (3) **host** all versions of all AirQuake releases in their original distributed form.
+
+Read the reconstructed history of the mod releases here:
+
+* [AirQuake Release History](research/history.md)
+
+## AirQuake File List
+
+Chronological list of official releases in [bin/](bin/) including date, filename link, and description.
+
+Release Date | File | Description
+--- | --- | ---
+
+
+* **Date Format**: YYYY-MM-DD for easy sorting.
+* **No Link**: indicates that we could not locate a copy of the file yet.
+* **No Date**: indicates that we could not corroborate the date of release yet.
+
+## How You Can Help
+
+Maybe you can help to make this archive more complete.
+
+* Do you know of a release not listed above?
+* Do you know a better description for one of the above releases?
+* Do you have a missing file for one of the above releases?
+
+### Missing File Wishlists
+
+Below are lists of known files missing from the archive.
+
+* [Filename Wishlist](research/wishlist.txt): list of known files missing from the archive.
+* [URL Wishlist](research/wishlist_urls.txt): list of broken URLs for files missing from the archive.
+
+If you can help, please contact me directly: jason.brownlee05@gmail.com
+
