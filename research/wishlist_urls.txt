@@ -27,3 +27,16 @@ http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq018.zip
 http://mirror.aarnet.edu.au/games/planetquake/ikq/airq018.zip
 http://www.gamers.org/pub/games/idgames2/planetquake/airq018.zip
 http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq018.zip
+
+# airq019.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq019.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq019.zip
+ftp://ftp.warzone.com/pub/quake/total_conversions/airquake/airq019.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq019.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq019.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq019.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq019.zip
+http://www.bluesnews.com/files/patches/tcs/airq019.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq019.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq019.zip
+http://www.pangea.ca/~christ/quake/airq019.zip
