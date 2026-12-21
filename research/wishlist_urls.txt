@@ -1,2 +1,29 @@
 # Wishlist URLs (known historical locations of wanted files)
 
+# airq016.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq016.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq016.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq016.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq016.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq016.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq016.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq016.zip
+
+# airq017.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq017.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq017.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq017.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq017.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq017.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq017.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/qca/airq017.zip
+
+# airq018.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/airq018.zip
+ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq018.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/airq018.zip
+http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq018.zip
+http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/airq018.zip
+http://mirror.aarnet.edu.au/games/planetquake/ikq/airq018.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/airq018.zip
+http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq018.zip

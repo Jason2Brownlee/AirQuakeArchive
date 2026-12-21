@@ -32,10 +32,6 @@ Contents:
 -rw-rw-r--  0 0      0         590 31 Jul  1997 AUTOEXEC.CFG
 ```
 
-## Test Build 8
-
-?
-
 ## Test Build 9
 
 Released as `airq009.zip`.
@@ -48,3 +44,15 @@ Contents:
 -rw-rw-r--  0 0      0        7040 17 Aug  1997 SPECS.TXT
 -rw-rw-r--  0 0      0         590 15 Aug  1997 AUTOEXEC.CFG
 ```
+
+## Test Build 16
+
+Released as `airq016.zip`.
+
+## Test Build 17
+
+Released as `airq017.zip`.
+
+## Test Build 18
+
+Released as `airq018.zip`.
