@@ -161,6 +161,26 @@ Released as `airq025.zip`.
 
 Released as `airq100.zip`.
 
+
+## AirQuake Levels
+
+Released as `airlv1.zip`.
+
+Contents of `airlv1.zip`:
+
+```text
+-rw-rw-r--  0 0      0     3880148 30 Nov  1997 PAK1.PAK
+```
+
+Contents of `PAK1.PAK`
+
+```text
+618860    maps/air1.bsp
+1724268   maps/air2.bsp
+787380    maps/air3.bsp
+749372    maps/aircity.bsp
+```
+
 ## v1.00a
 
 Released as `airq100a.zip`.
