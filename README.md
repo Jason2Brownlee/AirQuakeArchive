@@ -37,6 +37,7 @@ Release Date | File | Description
 1997???? | airq024b.zip | Test Build 24b
 1997???? | airq024p.zip | Test Build 24p
 1997???? | airq025.zip | Test Build 25
+19971007 | [airquwad.zip](bin/airquwad.zip) | Texture Wad
 19971109 | airq100.zip ([txt](bin/airq100.txt)) | v1.00
 19971128 | [airmaps.zip](bin/airmaps.zip) | AirQuake Level Sources (maps)
 19971130 | [airlv1.zip](bin/airlv1.zip) | AirQuake Levels
@@ -45,6 +46,7 @@ Release Date | File | Description
 19971219 | [airq102.zip](bin/airq102.zip) ([txt](bin/airq102.txt)) | v1.02
 19991018 | [airq103.zip](bin/airq103.zip) ([txt](bin/airq103.txt)) | v1.03p
 19991018 | [aqsource.zip](bin/aqsource.zip) | v1.03 Source
+
 
 
 * **Date Format**: YYYY-MM-DD for easy sorting.

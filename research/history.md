@@ -157,6 +157,17 @@ Released as `airq024p.zip`.
 
 Released as `airq025.zip`.
 
+## Texture Wad
+
+Released as `airquwad.zip`.
+
+Contents:
+
+```text
+-rw-rw-r--  0 0      0      427436  6 Oct  1997 AIRQUAKE.WAD
+-rw-rw-r--  0 0      0         600  7 Oct  1997 AIRQUWAD.TXT
+```
+
 ## v1.00
 
 Released as `airq100.zip`.
