@@ -192,7 +192,13 @@ Contents of `airq100.zip`:
 -rw-rw-r--  0 0      0        5368 20 Nov  1997 AIRSAY.RC
 ```
 
+## v1.01
 
+Released as `airq101.zip`.
 
+Contents:
 
+```text
+-rw-rw-r--  0 0      0      479524 10 Dec  1997 PROGS.DAT
+```
 
