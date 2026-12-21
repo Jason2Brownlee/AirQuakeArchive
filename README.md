@@ -18,7 +18,8 @@ Chronological list of official releases in [bin/](bin/) including date, filename
 
 Release Date | File | Description
 --- | --- | ---
-
+19970803 | [airq007.zip](bin/airq007.zip) | Test Build 7
+19970818 | [airq009.zip](bin/airq009.zip) | Test Build 9
 
 * **Date Format**: YYYY-MM-DD for easy sorting.
 * **No Link**: indicates that we could not locate a copy of the file yet.
