@@ -161,7 +161,19 @@ Released as `airq025.zip`.
 
 Released as `airq100.zip`.
 
-Contents:
+## v1.00a
+
+Released as `airq100a.zip`.
+
+Contents of `airq100a.zip`:
+
+```text
+-rw-rw-r--  0 0      0      479396  1 Dec  1997 PROGS.DAT
+```
+
+The file `airq100.zip` was re-released.
+
+Contents of `airq100.zip`:
 
 ```text
 -rw-rw-r--  0 0      0     9638301 30 Nov  1997 PAK0.PAK
@@ -179,6 +191,7 @@ Contents:
 -rw-rw-r--  0 0      0          21 15 Oct  1997 MAP03.CFG
 -rw-rw-r--  0 0      0        5368 20 Nov  1997 AIRSAY.RC
 ```
+
 
 
 
