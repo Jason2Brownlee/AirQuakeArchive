@@ -108,6 +108,27 @@ Released as `airq023.zip`.
 
 Released as `airq024.zip`.
 
+Contents:
+
+```text
+-rw-rw-r--@ 1 jasonb  staff     2462 26 Sep  1997 AIR2.TXT
+-rw-rw-r--@ 1 jasonb  staff     3041  7 Oct  1997 AIRCITY.TXT
+-rw-rw-r--@ 1 jasonb  staff    22744 21 Oct  1997 AIRQUAKE.TXT
+-rw-rw-r--@ 1 jasonb  staff      557 18 Sep  1997 AQALIAS.CFG
+-rw-rw-r--@ 1 jasonb  staff      265 16 Sep  1997 AUTOEXEC.CFG
+-rw-rw-r--@ 1 jasonb  staff     4790 21 Oct  1997 CONFIG.CFG
+drwxrwxr-x@ 3 jasonb  staff       96 22 Dec 09:50 GFX
+-rw-rw-r--@ 1 jasonb  staff       17 16 Oct  1997 MAP00.CFG
+-rw-rw-r--@ 1 jasonb  staff       17 16 Oct  1997 MAP01.CFG
+-rw-rw-r--@ 1 jasonb  staff       17 16 Oct  1997 MAP02.CFG
+-rw-rw-r--@ 1 jasonb  staff       20 16 Oct  1997 MAP03.CFG
+drwxrwxr-x@ 6 jasonb  staff      192 22 Dec 09:50 MAPS
+-rw-rw-r--@ 1 jasonb  staff  8583429 21 Oct  1997 PAK0.PAK
+-rw-rw-r--@ 1 jasonb  staff   451204 21 Oct  1997 PROGS.DAT
+-rw-rw-r--@ 1 jasonb  staff      325 16 Sep  1997 QUAKE.RC
+-rw-rw-r--@ 1 jasonb  staff    15288 21 Oct  1997 SPECS.TXT
+```
+
 ## Test Build 25
 
 Released as `airq025.zip`.
