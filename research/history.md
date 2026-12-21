@@ -202,3 +202,33 @@ Contents:
 -rw-rw-r--  0 0      0      479524 10 Dec  1997 PROGS.DAT
 ```
 
+## v1.02
+
+Released as `airq102.zip`.
+
+Contents:
+
+```text
+drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
+-rw-rw-r--  0 0      0     9638301 30 Nov  1997 PAK0.PAK
+-rw-rw-r--  0 0      0      480176 19 Dec  1998 PROGS.DAT
+-rw-rw-r--  0 0      0         268 30 Nov  1997 DESCRIPT.ION
+-rw-rw-r--  0 0      0         714 20 Nov  1997 AQALIAS.CFG
+-rw-rw-r--  0 0      0         397 18 Dec  1998 AUTOEXEC.CFG
+-rw-rw-r--  0 0      0       14592 19 Dec  1998 SPECS.TXT
+-rw-rw-r--  0 0      0       24582 19 Dec  1998 AIRQUAKE.TXT
+-rw-rw-r--  0 0      0         345  9 Nov  1997 QUAKE.RC
+-rw-rw-r--  0 0      0        2886  9 Nov  1997 AIR2.TXT
+-rw-rw-r--  0 0      0        3115  5 Oct  1997 AIRCITY.TXT
+-rw-rw-r--  0 0      0          18 15 Oct  1997 MAP00.CFG
+-rw-rw-r--  0 0      0          18 15 Oct  1997 MAP01.CFG
+-rw-rw-r--  0 0      0          18 15 Oct  1997 MAP02.CFG
+-rw-rw-r--  0 0      0          21 15 Oct  1997 MAP03.CFG
+-rw-rw-r--  0 0      0        4687 18 Dec  1998 CONFIG.CFG
+-rw-rw-r--  0 0      0        5368 20 Nov  1997 AIRSAY.RC
+-rw-rw-r--  0 0      0     3880148 30 Nov  1997 PAK1.PAK
+-rw-rw-r--  0 0      0          64 19 Dec  1998 aq95.bat
+-rw-rw-r--  0 0      0          66 19 Dec  1998 aq.bat
+-rw-rw-r--  0 0      0          69 19 Dec  1998 waq.bat
+```
+

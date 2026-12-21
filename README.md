@@ -38,8 +38,9 @@ Release Date | File | Description
 1997???? | airq024p.zip | Test Build 24p
 1997???? | airq025.zip | Test Build 25
 19971109 | airq100.zip ([txt](bin/airq100.txt)) | v1.00
-19971201 | [airq100a.zip](bin/airq100a.zip)<br>[airq100.zip](bin/airq100_update.zip) | v1.00a
+19971201 | [airq100a.zip](bin/airq100a.zip)<br>[airq100.zip](bin/airq100_update.zip) (update) | v1.00a
 19971210 | [airq101.zip](bin/airq101.zip) | v1.01
+19971219 | [airq102.zip](bin/airq102.zip) ([txt](bin/airq102.txt)) | v1.02
 
 * **Date Format**: YYYY-MM-DD for easy sorting.
 * **No Link**: indicates that we could not locate a copy of the file yet.
