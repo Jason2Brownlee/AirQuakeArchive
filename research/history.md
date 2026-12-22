@@ -172,6 +172,8 @@ Contents:
 
 Released as `airq100.zip`.
 
+The version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat`.
+
 
 ## AirQuake Level Sources (Maps)
 
@@ -253,6 +255,18 @@ Contents:
 
 Released as `aqsource.zip`.
 
+The v1.02 source and v1.03 source appear to have been released with the same `aqsource.zip` filename.
+
+The independently distributed `aqsource.txt` file appears to be for the 1.01 source release:
+
+```text
+AQsource.zip : AirQuake TC source version 1.01
+
+This is the final and official source code for AirQuake TC 1.01
+By Iikka Keranen, copyright 1997
+...
+```
+
 
 ## v1.02
 
@@ -287,6 +301,8 @@ drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
 ## v1.02 Source
 
 Released as `aqsource.zip`.
+
+The v1.01 source and v1.03 source appear to have been released with the same `aqsource.zip` filename.
 
 
 ## v1.03p
