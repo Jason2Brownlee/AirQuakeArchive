@@ -145,6 +145,14 @@ Links:
 
 -- [http://www.shugashack.com/archives/s28_s22.htm](https://web.archive.org/web/20010109224500/http://www.shugashack.com/archives/s28_s22.htm)
 
+Mentioned on VoodooExtreme:
+
+> Sunday - September 21, 1997\
+> New AirQuake News: Sharky @ 6:20pm MDT\
+> That Quake engine sure is versatile eh? Who'd have ever imagined it as AirQuake eh? Well it works and bloody well too. In any case there's a newer version out today with an EXTRA level. So just click on through to the other side: http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://www.voodooextreme.com/newsarc/oldnews19.html](https://web.archive.org/web/19980202020909/http://www.voodooextreme.com/newsarc/oldnews19.html)
+
 ## Test Build 20
 
 Released as `airq020.zip`.
@@ -319,6 +327,14 @@ Links:
 * https://www.bluesnews.com/files/patches/tcs/airq022.txt
 
 -- https://www.bluesnews.com/s/229056/new-airquake
+
+Mentioned on VoodooExtreme:
+
+> Monday - October 6, 1997\
+> AirQuake Test 22 Out News: Sharky @ 7:05am MDT\
+> Looks like Blue from Blue's has come back from his fishing trip eh? Not during Shark Week too. I am appalled:). Anyway the king of the Quaker's has just spoken of the new AirQuake TC having been released. You can get the weird but funky TC from him or just go to the AirQuake TC Site.
+
+-- [http://www.voodooextreme.com/newsarc/oldnews23.html](https://web.archive.org/web/19980202020744/http://www.voodooextreme.com/newsarc/oldnews23.html)
 
 ## Test Build 23
 
