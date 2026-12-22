@@ -63,13 +63,40 @@ Contents:
 
 Released as `airq016.zip`.
 
+Listed:
+
+```text
+[TXT] airq016.txt            08-Sep-1997 06:20    15k
+[CMP] airq016.zip            08-Sep-1997 06:26   1.1M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 ## Test Build 17
 
 Released as `airq017.zip`.
 
+Listed:
+
+```text
+[TXT] airq017.txt            10-Sep-1997 00:37    16k
+[CMP] airq017.zip            10-Sep-1997 00:43   1.1M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 ## Test Build 18
 
 Released as `airq018.zip`.
+
+Listed:
+
+```text
+[TXT] airq018.txt            15-Sep-1997 10:18    17k
+[CMP] airq018.zip            15-Sep-1997 10:25   1.5M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on BluesNews:
 
@@ -86,6 +113,15 @@ Links:
 
 Released as `airq019.zip`.
 
+Listed:
+
+```text
+[TXT] airq019.txt            21-Sep-1997 11:30    17k
+[CMP] airq019.zip            21-Sep-1997 20:00   1.5M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Mentioned on BluesNews:
 
 > New AirQuake [Sep 22, 1997, 11:00 am ET] – Post a Comment\
@@ -100,6 +136,15 @@ Links:
 ## Test Build 20
 
 Released as `airq020.zip`.
+
+Listed:
+
+```text
+[TXT] airq020.txt            29-Sep-1997 11:48    18k
+[CMP] airq020.zip            25-Sep-1997 07:44   1.8M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on BluesNews:
 
@@ -117,6 +162,14 @@ Links:
 
 Released as `altprogs.zip`.
 
+Listed:
+
+```text
+[CMP] altprogs.zip           26-Sep-1997 20:00   148k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Contains:
 
 ```text
@@ -128,6 +181,14 @@ Contains:
 ## Air Say
 
 Released as `airsay.rc`.
+
+Listed:
+
+```text
+[   ] airsay.rc              28-Sep-1997 10:08     5k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Comment at the top:
 
@@ -171,6 +232,15 @@ Links:
 
 Released as `airq021.zip`.
 
+Listed:
+
+```text
+[TXT] airq021.txt            29-Sep-1997 11:56    19k
+[CMP] airq021.zip            29-Sep-1997 12:05   2.0M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Mentioned on BluesNews:
 
 > New AirQuake [Sep 30, 1997, 11:00 am ET] – Post a Comment\
@@ -201,6 +271,15 @@ Contents:
 
 Released as `airq022.zip`.
 
+Listed:
+
+```text
+[TXT] airq022.txt            05-Oct-1997 10:38    20k
+[CMP] airq022.zip            05-Oct-1997 10:49   2.2M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 ## Test Build 22a
 
 Released as `airq022a.zip`.
@@ -222,6 +301,15 @@ Links:
 
 Released as `airq023.zip`.
 
+Listed:
+
+```text
+[TXT] airq023.txt            15-Oct-1997 05:59    22k
+[CMP] airq023.zip            14-Oct-1997 20:00   3.2M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Mentioned on BluesNews:
 
 > New AirQuake (Updated) [Oct 15, 1997, 11:00 am ET] – Post a Comment\
@@ -240,9 +328,26 @@ Links:
 
 Released as `airq023a.zip`.
 
+Listed:
+
+```text
+[CMP] airq023a.zip           15-Oct-1997 11:15   143k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
+
 ## Test Build 23b (fix)
 
 Released as `airq023b.zip`.
+
+Listed:
+
+```text
+[CMP] airq023b.zip           17-Oct-1997 00:58   143k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on BluesNews:
 
@@ -259,6 +364,14 @@ Links:
 ## Test Build 24
 
 Released as `airq024.zip`.
+
+Listed:
+
+```text
+[CMP]	airq024.zip            20-Oct-1997 09:25   3.3M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on BluesNews:
 
@@ -297,6 +410,14 @@ drwxrwxr-x@ 6 jasonb  staff      192 22 Dec 09:50 MAPS
 
 Released as `airq024a.zip`.
 
+Listed:
+
+```text
+[CMP] airq024a.zip           21-Oct-1997 05:04   151k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Mentioned on BluesNews:
 
 > AirQuake Fix [Oct 22, 1997, 11:00 am ET] – Post a Comment\
@@ -309,17 +430,42 @@ Links:
 
 -- https://www.bluesnews.com/s/229300/airquake-fix
 
-## Test Build 24b (fix)
-
-Released as `airq024b.zip`.
-
 ## Test Build 24p (fix)
 
 Released as `airq024p.zip`.
 
+Listed:
+
+```text
+[CMP] airq024p.zip           21-Oct-1997 05:11   1.4M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
+## Test Build 24b (fix)
+
+Released as `airq024b.zip`.
+
+Listed:
+
+```text
+[CMP] airq024b.zip           23-Oct-1997 03:29   364k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 ## Test Build 25
 
 Released as `airq025.zip`.
+
+Listed:
+
+```text
+[TXT] airq025.txt            10-Nov-1997 07:40    24k
+[CMP] airq025.zip            09-Nov-1997 04:36   3.3M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on BluesNews:
 
@@ -338,6 +484,15 @@ Links:
 ## Texture Wad (v2)
 
 Released as `airquwad.zip`, the same filename as previous release.
+
+Listed:
+
+```text
+[CMP]
+ airquwad.zip           08-Oct-1997 02:41   120k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on AirQuake News:
 
@@ -368,6 +523,14 @@ The version 1.00a re-released an updated `airq100.zip` (same filename) with the 
 
 Released as `airmaps.zip`.
 
+Listed:
+
+```text
+[CMP] airmaps.zip            20-Dec-1997 15:58    92k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Contents:
 
 ```text
@@ -383,6 +546,14 @@ Contents:
 ## AirQuake Levels
 
 Released as `airlv1.zip`.
+
+Listed:
+
+```text
+ airlv1.zip             30-Nov-1997 11:32   1.2M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Contents of `airlv1.zip`:
 
@@ -402,6 +573,16 @@ Contents of `PAK1.PAK`
 ## v1.00a
 
 Released as `airq100a.zip`.
+
+Listed:
+
+```text
+[TXT] airq100.txt            30-Nov-1997 11:51    25k
+[CMP] airq100.zip            30-Nov-1997 19:20   3.1M
+[CMP] airq100a.zip           30-Nov-1997 19:03   161k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Mentioned on BluesNews:
 
@@ -450,6 +631,14 @@ Contents of `airq100.zip`:
 
 Released as `airq101.zip`.
 
+Listed:
+
+```text
+[CMP] airq101.zip            20-Dec-1997 15:59   161k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 Mentioned on BluesNews:
 
 > Final AirQuake [Dec 20, 1997, 11:00 am ET] – Post a Comment\
@@ -475,6 +664,14 @@ Released as `aqsource.zip`.
 
 The v1.02 source and v1.03 source appear to have been released with the same `aqsource.zip` filename.
 
+Listed:
+
+```text
+[TXT] aqsource.txt           20-Dec-1997 15:59     1k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
 The independently distributed `aqsource.txt` file appears to be for the 1.01 source release:
 
 ```text
@@ -489,6 +686,15 @@ By Iikka Keranen, copyright 1997
 ## v1.02
 
 Released as `airq102.zip`.
+
+Listed:
+
+```text
+[TXT] airq102.txt            19-Dec-1998 11:15    24k
+[CMP] airq102.zip            19-Dec-1998 11:39   4.4M
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 Contents:
 
@@ -521,6 +727,14 @@ drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
 Released as `aqsource.zip`.
 
 The v1.01 source and v1.03 source appear to have been released with the same `aqsource.zip` filename.
+
+Listed:
+
+```text
+[CMP] aqsource.zip           19-Dec-1998 14:30   147k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
 
 ## v1.03p
@@ -609,4 +823,4 @@ Contents of `aqsource.zip`:
 * https://github.com/hemebond/airquake
 * Review: [http://www.public.usit.net/jerwin/airquake.html](https://web.archive.org/web/19981205074930/http://www.public.usit.net/jerwin/airquake.html) (archived)
 * https://frag-net.com/mod_quake_airquake.html
-
+* [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
