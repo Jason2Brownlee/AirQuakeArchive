@@ -841,3 +841,5 @@ Contents of `aqsource.zip`:
 * Review: [http://www.public.usit.net/jerwin/airquake.html](https://web.archive.org/web/19981205074930/http://www.public.usit.net/jerwin/airquake.html) (archived)
 * https://frag-net.com/mod_quake_airquake.html
 * [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+* Review: [http://www.planetquake.com/qca/reviews/patch156.htm](https://web.archive.org/web/19991008054842/http://www.planetquake.com/qca/reviews/patch156.htm) (archived)
+
