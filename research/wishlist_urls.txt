@@ -152,6 +152,7 @@ http://www.gamers.org/pub/games/idgames2/planetquake/ikq/airq024p.zip
 
 # airq025.zip
 ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq025.zip
+ftp://ftp.cdrom.com/pub/planetquake/ikq/airq025.zip
 ftp://ftp.dataforce.net/pub/Quake/Patches/AirQuake/airq025.zip
 http://ftp.gamers.org/pub/games/idgames2/planetquake/airq025.zip
 http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/airq025.zip
