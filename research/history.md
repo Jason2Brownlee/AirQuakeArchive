@@ -133,6 +133,18 @@ Links:
 
 -- https://www.bluesnews.com/s/228888/new-airquake
 
+Mentioned on ShugaShack:
+
+> Monday, September 22   5:47pm\
+AirQuake\
+> A new version of "AirQuake" has been released over at the homepage. I just read this over at VooDoo Extreme and will have to head on over there to check it out myself.
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://www.shugashack.com/archives/s28_s22.htm](https://web.archive.org/web/20010109224500/http://www.shugashack.com/archives/s28_s22.htm)
+
 ## Test Build 20
 
 Released as `airq020.zip`.
@@ -253,6 +265,17 @@ Links:
 * ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq021.zip
 
 -- https://www.bluesnews.com/s/228995/new-airquake
+
+Mentioned on ShugaShack:
+
+> Tuesday, September 30   9:13pm\
+> est version 21 of AirQuake has been released at the homepage. -Prophet
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://www.shugashack.com/archives/o4_s29.htm](https://web.archive.org/web/20000816012449/http://www.shugashack.com/archives/o4_s29.htm)
 
 Contents:
 
@@ -481,6 +504,20 @@ Links:
 
 -- https://www.bluesnews.com/s/229543/new-airquake
 
+Mentioned on ShugaShack:
+
+> Sunday, November 9  10:02pm\
+> AirQuake Test25
+>  All kinds of new features in this continually progressing Quake mod that is well worth checking out. Dig on the homepage to grab a copy.
+>
+>> "This update adds a new defense turret, new models for Dogfighter and AMRAAM, and a lot of little code fixes that should make it work more reliably than test 24. Also the Air2 now has more to do in single player, although it still lacks an exit..."
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://www.shugashack.com/archives/n15_n9.htm](https://web.archive.org/web/20000816012348/http://www.shugashack.com/archives/n15_n9.htm)
+
 ## Texture Wad (v2)
 
 Released as `airquwad.zip`, the same filename as previous release.
@@ -517,6 +554,31 @@ Contents:
 Released as `airq100.zip`.
 
 The version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat`.
+
+Mentioned on Redwoods News:
+
+> December 1, 1997
+>
+> AirQuake 1.0 Released\
+> Wow, can't believe it's already December. By the way, the U2 concert rocket on Friday. Traffic sucked, but a snafu ended up getting us better seats on the floor, so I was happy. Anyway, I saw on Blue's that AirQuake version 1.00 has been released. This is one that I intend to try out soon, as I hear it's pretty cool.
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://redwood.stomped.com/1297.html](https://web.archive.org/web/20010303004714/http://redwood.stomped.com/1297.html)
+
+Mentioned on ShugaShack:
+
+> Sunday, November 30  2:22pm\
+> AirQuake v1.0\
+> Here ya go, AirQuake has finally hit version 1.0. Check out the homepage and download your copy of what is probably one of the top quality TC's out there.
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://shugashack.com/archives/n30_n23.htm](https://web.archive.org/web/19991002220110/http://shugashack.com/archives/n30_n23.htm)
 
 
 ## AirQuake Level Sources (Maps)
@@ -651,6 +713,19 @@ Links:
 * https://www.bluesnews.com/files/patches/tcs/airq100.zip
 
 -- https://www.bluesnews.com/s/230126/final-airquake
+
+Mentioned on Redwoods News:
+
+> December 22, 1997
+>
+> AirQuake 1.01 Released\
+> The AirQuake page has the update for version 1.01, which was released last night. Thanks Frag Man.
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://redwood.stomped.com/1297.html](https://web.archive.org/web/20010303004714/http://redwood.stomped.com/1297.html)
 
 Contents:
 
