@@ -608,5 +608,5 @@ Contents of `aqsource.zip`:
 * https://www.moddb.com/mods/air-quake/downloads/airquake-103
 * https://github.com/hemebond/airquake
 * Review: [http://www.public.usit.net/jerwin/airquake.html](https://web.archive.org/web/19981205074930/http://www.public.usit.net/jerwin/airquake.html) (archived)
-
+* https://frag-net.com/mod_quake_airquake.html
 
