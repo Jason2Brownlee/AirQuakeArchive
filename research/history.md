@@ -185,6 +185,17 @@ Released as `airq025.zip`.
 
 Released as `airquwad.zip`.
 
+Mentioned on AirQuake News:
+
+> (9/28)\
+> The current airquake texture wad is now downloadable here.
+
+Links:
+
+* ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airquwad.zip
+
+-- [http://planetquake.com/ikq/aqolnews.htm](https://web.archive.org/web/19980218123339/http://planetquake.com/ikq/aqolnews.htm)
+
 Contents:
 
 ```text
@@ -407,3 +418,12 @@ Contents of `aqsource.zip`:
 -rw-rw-r--  0 0      0       19459 30 Nov  1997 WORLD.QC
 -rw-rw-r--  0 0      0        6394 19 Dec  1998 AAG.QC
 ```
+
+## References
+
+* https://www.quaddicted.com/files/mirrors/ftp.planetquake.com/ikq/
+* https://www.moddb.com/mods/air-quake/downloads/airquake-103
+* https://github.com/hemebond/airquake
+
+
+
