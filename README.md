@@ -25,13 +25,13 @@ Release Date | File | Description
 1997???? | airq017.zip | Test Build 17
 19970917 | airq018.zip | Test Build 18
 19970922 | airq019.zip | Test Build 19
-1997???? | airq020.zip | Test Build 20
+19970925 | airq020.zip | Test Build 20
 19970927 | [altprogs.zip](bin/altprogs.zip) | Test Build 20 AltProgs (update)
 19970926 | [airsay.rc](bin/airsay.rc)<br>[airsay.txt](bin/airsay.txt) | Updated Air Say
 19970928 | airquwad.zip | Texture Wad (v1)
-1997???? | airq021.zip<br>[airq021_repack.zip](bin/airq021_repack.zip) | Test Build 21
+19970930 | airq021.zip<br>[airq021_repack.zip](bin/airq021_repack.zip) | Test Build 21
 1997???? | airq022.zip | Test Build 22
-1997???? | airq022a.zip | Test Build 22a
+19971005 | airq022a.zip | Test Build 22a
 1997???? | airq023.zip | Test Build 23
 1997???? | airq023a.zip | Test Build 23a
 1997???? | airq023b.zip | Test Build 23b

@@ -101,6 +101,18 @@ Links:
 
 Released as `airq020.zip`.
 
+Mentioned on BluesNews:
+
+> New AirQuake [Sep 25, 1997, 11:00 am ET] – Post a Comment\
+> AirQuake test 20 (1.8 MB) has been released on the AirQuake TC homepage. The new build features a HoverCraft. Thanks Skullhammer
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq020.zip
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- https://www.bluesnews.com/s/228939/new-airquake
+
 ## Test Build 20 Altprogs
 
 Released as `altprogs.zip`.
@@ -159,7 +171,20 @@ Links:
 
 Released as `airq021.zip`.
 
-contents:
+Mentioned on BluesNews:
+
+> New AirQuake [Sep 30, 1997, 11:00 am ET] – Post a Comment\
+> AirQuake test 21 (2.0 MB) has been released on the AirQuake page (beware, the link there leads to test 20, to get test 21 from CD-ROM.COM click here). The new version fixes the ghost vehicle bug, adds new chopper sounds, and includes a revised AirCity map. Thanks Prophet.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq021.zip
+* http://www.planetquake.com/ikq/airquake.htm
+* ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airq021.zip
+
+-- https://www.bluesnews.com/s/228995/new-airquake
+
+Contents:
 
 ```text
 -rw-r--r--@ 1 jasonb  staff     2527 25 Sep  1997 AIR2.TXT
@@ -179,6 +204,19 @@ Released as `airq022.zip`.
 ## Test Build 22a
 
 Released as `airq022a.zip`.
+
+Mentioned on BluesNews:
+
+> New AirQuake [Oct 05, 1997, 11:00 am ET] – Post a Comment\
+> AirQuake test 22 (2.2 MB) has been released on the AirQuake TC homepage, featuring a new level and the fighter-bomber. Here's the read me.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq022a.zip
+* http://www.planetquake.com/ikq/airquake.htm
+* https://www.bluesnews.com/files/patches/tcs/airq022.txt
+
+-- https://www.bluesnews.com/s/229056/new-airquake
 
 ## Test Build 23
 
