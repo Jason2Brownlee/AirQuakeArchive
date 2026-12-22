@@ -5,7 +5,7 @@ Reconstructed history of AirQuake.
 
 ## Homepages
 
-1. http://www.student.oulu.fi/~ikeranen/quake/
+1. [http://www.student.oulu.fi/~ikeranen/addon.htm](https://web.archive.org/web/19981202175916/http://www.student.oulu.fi/%7Eikeranen/addon.htm) (archived)
 2. [http://www.planetquake.com/ikq/airquake.htm](https://web.archive.org/web/19980113012832/http://www.planetquake.com/ikq/airquake.htm) (archived)
 
 ## Test Build 5
@@ -71,9 +71,31 @@ Released as `airq017.zip`.
 
 Released as `airq018.zip`.
 
+Mentioned on BluesNews:
+
+>  AirQuake [Sep 17, 1997, 11:00 am ET] – Post a Comment\
+> A new progs.dat for AirQuake test 18 has been released on the AirQuake page, fixing a few bugs. Thanks Magma.
+
+Links:
+
+* http://planetquake.com/ikq/airquake.htm
+
+-- https://www.bluesnews.com/s/228821/new-airquake
+
 ## Test Build 19
 
 Released as `airq019.zip`.
+
+Mentioned on BluesNews:
+
+> New AirQuake [Sep 22, 1997, 11:00 am ET] – Post a Comment\
+> AirQuake test 19 (1.5 MB), the truly amazing Aircraft TC, has been released, including a new level, on the AirQuake TC homepage. Thanks Prophet.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq019.zip
+
+-- https://www.bluesnews.com/s/228888/new-airquake
 
 ## Test Build 20
 

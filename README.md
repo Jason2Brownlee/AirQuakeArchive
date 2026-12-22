@@ -23,8 +23,8 @@ Release Date | File | Description
 19970818 | [airq009.zip](bin/airq009.zip) | Test Build 9
 1997???? | airq016.zip | Test Build 16
 1997???? | airq017.zip | Test Build 17
-1997???? | airq018.zip | Test Build 18
-1997???? | airq019.zip | Test Build 19
+19970917 | airq018.zip | Test Build 18
+19970922 | airq019.zip | Test Build 19
 1997???? | airq020.zip | Test Build 20
 19970927 | [altprogs.zip](bin/altprogs.zip) | Test Build 20 AltProgs (update)
 19970926 | [airsay.rc](bin/airsay.rc)<br>[airsay.txt](bin/airsay.txt) | Updated Air Say
