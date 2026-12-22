@@ -28,6 +28,7 @@ Release Date | File | Description
 1997???? | airq020.zip | Test Build 20
 19970927 | [altprogs.zip](bin/altprogs.zip) | Test Build 20 AltProgs (update)
 19970926 | [airsay.rc](bin/airsay.rc)<br>[airsay.txt](bin/airsay.txt) | Updated Air Say
+19970928 | airquwad.zip | Texture Wad (v1)
 1997???? | airq021.zip<br>[airq021_repack.zip](bin/airq021_repack.zip) | Test Build 21
 1997???? | airq022.zip | Test Build 22
 1997???? | airq022a.zip | Test Build 22a
@@ -39,7 +40,7 @@ Release Date | File | Description
 1997???? | airq024b.zip | Test Build 24b
 1997???? | airq024p.zip | Test Build 24p
 1997???? | airq025.zip | Test Build 25
-19971007 | [airquwad.zip](bin/airquwad.zip) | Texture Wad
+19971007 | [airquwad.zip](bin/airquwad.zip) | Texture Wad (v2)
 19971109 | airq100.zip ([txt](bin/airq100.txt)) | v1.00
 19971128 | [airmaps.zip](bin/airmaps.zip) | AirQuake Level Sources (maps)
 19971130 | [airlv1.zip](bin/airlv1.zip) | AirQuake Levels

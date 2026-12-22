@@ -103,6 +103,36 @@ echo "Radio communications script for AirQuake"
 ...
 ```
 
+Mentioned on AirQuake News:
+
+> (9/28)\
+> The nice people at Fullmoon Madness have come up with an .rc file with some useful commands for teamplay. Download airsay.rc or read its release announcement (txt).
+
+Links:
+
+* http://tyr.nimad.fi/~fullmoon
+* ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airsay.rc
+* http://planetquake.com/ikq/airsay.txt
+
+-- [http://planetquake.com/ikq/aqolnews.htm](https://web.archive.org/web/19980218123339/http://planetquake.com/ikq/aqolnews.htm)
+
+
+## Texture Wad (v1)
+
+Released as `airquwad.zip`, the same filename as the next release.
+
+Mentioned on AirQuake News:
+
+> (9/28)\
+> The current airquake texture wad is now downloadable here.
+
+Links:
+
+* ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airquwad.zip
+
+-- [http://planetquake.com/ikq/aqolnews.htm](https://web.archive.org/web/19980218123339/http://planetquake.com/ikq/aqolnews.htm)
+
+
 ## Test Build 21
 
 Released as `airq021.zip`.
@@ -181,13 +211,13 @@ Released as `airq024p.zip`.
 
 Released as `airq025.zip`.
 
-## Texture Wad
+## Texture Wad (v2)
 
-Released as `airquwad.zip`.
+Released as `airquwad.zip`, the same filename as previous release.
 
 Mentioned on AirQuake News:
 
-> (9/28)\
+> (10/8)\
 > The current airquake texture wad is now downloadable here.
 
 Links:
