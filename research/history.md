@@ -91,6 +91,18 @@ Contains:
 -rw-rw-r--  0 0      0       33554 26 Sep  1997 CHOP1.WAV
 ```
 
+## Air Say
+
+Released as `airsay.rc`.
+
+Comment at the top:
+
+```text
+echo "Airsay.rc v0.2 (26.9.97)"
+echo "Radio communications script for AirQuake"
+...
+```
+
 ## Test Build 21
 
 Released as `airq021.zip`.
