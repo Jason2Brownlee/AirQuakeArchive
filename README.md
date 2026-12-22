@@ -31,14 +31,14 @@ Release Date | File | Description
 19970928 | airquwad.zip | Texture Wad (v1)
 19970930 | airq021.zip<br>[airq021_repack.zip](bin/airq021_repack.zip) | Test Build 21
 1997???? | airq022.zip | Test Build 22
-19971005 | airq022a.zip | Test Build 22a
+19971005 | airq022a.zip | Test Build 22a (fix)
 1997???? | airq023.zip | Test Build 23
-1997???? | airq023a.zip | Test Build 23a
-1997???? | airq023b.zip | Test Build 23b
-19971021 | airq024.zip<br>[airq024_repack.zip](bin/airq024_repack.zip) | Test Build 24
-1997???? | airq024a.zip | Test Build 24a
-1997???? | airq024b.zip | Test Build 24b
-1997???? | airq024p.zip | Test Build 24p
+19971015 | airq023a.zip | Test Build 23a (fix)
+19971017 | airq023b.zip | Test Build 23b (fix)
+19971020 | airq024.zip<br>[airq024_repack.zip](bin/airq024_repack.zip) | Test Build 24
+1997???? | airq024a.zip | Test Build 24a (fix)
+1997???? | airq024b.zip | Test Build 24b (fix)
+1997???? | airq024p.zip | Test Build 24p (fix)
 1997???? | airq025.zip | Test Build 25
 19971007 | [airquwad.zip](bin/airquwad.zip) | Texture Wad (v2)
 19971109 | airq100.zip ([txt](bin/airq100.txt)) | v1.00

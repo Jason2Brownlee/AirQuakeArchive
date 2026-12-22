@@ -222,17 +222,55 @@ Links:
 
 Released as `airq023.zip`.
 
-## Test Build 23a
+Mentioned on BluesNews:
+
+> New AirQuake (Updated) [Oct 15, 1997, 11:00 am ET] – Post a Comment\
+> Test 23 of AirQuake (3.3 MB), and a subsequent fixed progs.dat to remove a teamplay bug (142 KB) have been released on the AirQuake TC homepage. The new version of this cool modification has a bunch of changes, as detailed in the read me.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq023.zip
+* https://www.bluesnews.com/files/patches/tcs/airq023a.zip
+* http://www.planetquake.com/ikq/airquake.htm#down
+* https://www.bluesnews.com/files/patches/tcs/airq023.txt
+
+-- https://www.bluesnews.com/s/229188/new-airquake-updated
+
+## Test Build 23a (fix)
 
 Released as `airq023a.zip`.
 
-## Test Build 23b
+## Test Build 23b (fix)
 
 Released as `airq023b.zip`.
+
+Mentioned on BluesNews:
+
+> AirQuake Fix Fix [Oct 17, 1997, 11:00 am ET] – Post a Comment\
+> Requoting one of my favorite movies, Brazil, "It seems my complication had a bit of a complication." There is another fix for AirQuake (142 KB) on the AirQuake TC homepage that contains a new progs.dat that addresses bugs in the sound code and RC bomb.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq023b.zip
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- https://www.bluesnews.com/s/229210/airquake-fix-fix
 
 ## Test Build 24
 
 Released as `airq024.zip`.
+
+Mentioned on BluesNews:
+
+> New AirQuake [Oct 20, 1997, 11:00 am ET] – Post a Comment\
+> Test 24 of AirQuake (3.3 MB) has been released on the AirQuake TC homepage.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq024.zip
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- https://www.bluesnews.com/s/229265/new-airquake
 
 Contents:
 
@@ -255,21 +293,47 @@ drwxrwxr-x@ 6 jasonb  staff      192 22 Dec 09:50 MAPS
 -rw-rw-r--@ 1 jasonb  staff    15288 21 Oct  1997 SPECS.TXT
 ```
 
-## Test Build 24a
+## Test Build 24a (fix)
 
 Released as `airq024a.zip`.
 
-## Test Build 24b
+Mentioned on BluesNews:
+
+> AirQuake Fix [Oct 22, 1997, 11:00 am ET] – Post a Comment\
+> There is a fixed progs.dat (151 KB) for AirQuake test 24 that repairs a teamplay bug (deja vu from test 23) on the AirQuake TC homepage.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq024a.zip
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- https://www.bluesnews.com/s/229300/airquake-fix
+
+## Test Build 24b (fix)
 
 Released as `airq024b.zip`.
 
-## Test Build 24p
+## Test Build 24p (fix)
 
 Released as `airq024p.zip`.
 
 ## Test Build 25
 
 Released as `airq025.zip`.
+
+Mentioned on BluesNews:
+
+> New AirQuake [Nov 09, 1997, 11:00 am ET] – Post a Comment\
+> Test 25 of AirQuake (3.4 MB) has been released on the AirQuake TC Homepage. Here's a quote:
+>
+>> "This update adds a new defense turret, new models for Dogfighter and AMRAAM, and a lot of little code fixes that should make it work more reliably than test 24. Also the Air2 now has more to do in single player, although it still lacks an exit..."
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq025.zip
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- https://www.bluesnews.com/s/229543/new-airquake
 
 ## Texture Wad (v2)
 
@@ -339,6 +403,22 @@ Contents of `PAK1.PAK`
 
 Released as `airq100a.zip`.
 
+Mentioned on BluesNews:
+
+> AirQuake 1.0 Fix [Nov 30, 1997, 11:00 am ET] – Post a Comment\
+> * Update: Download AirQuake 1.00a (161 KB) if you downloaded AirQuake 1.0 earlier today (not required if you're first getting it now), which fixes the now traditional teamplay bug.
+> * Original story: Version 1.0 of AirQuake (3.1 MB) has been released on the AirQuake page. AirQuake is a remarkable Quake TC that turns Quake into an air war, putting you behind the controls of fighter planes and bombers. If this is your first AirQuake download, you must also download AirLv1 (1.2 MB), which contains the levels.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq100a.zip
+* https://www.bluesnews.com/files/patches/tcs/airq100.zip
+* http://www.planetquake.com/ikq/airquake.htm
+* https://www.bluesnews.com/files/patches/tcs/airlv1.zip
+
+-- https://www.bluesnews.com/s/229832/airquake-1-0-fix
+
+
 Contents of `airq100a.zip`:
 
 ```text
@@ -369,6 +449,19 @@ Contents of `airq100.zip`:
 ## v1.01
 
 Released as `airq101.zip`.
+
+Mentioned on BluesNews:
+
+> Final AirQuake [Dec 20, 1997, 11:00 am ET] – Post a Comment\
+> Version 1.01 of AirQuake (161 KB), the remarkable air combat TC for Quake by Iikka Keränen has been released on the AirQuake TC homepage. The new release, a progs.dat upgrade that requires a previous installation of AirQuake 1.00 (3.1 MB), is a bug fix, and is the final version of AirQuake, according to the news on the page.
+
+Links:
+
+* https://www.bluesnews.com/files/patches/tcs/airq101.zip
+* http://www.planetquake.com/ikq/airquake.htm
+* https://www.bluesnews.com/files/patches/tcs/airq100.zip
+
+-- https://www.bluesnews.com/s/230126/final-airquake
 
 Contents:
 
@@ -514,6 +607,6 @@ Contents of `aqsource.zip`:
 * https://www.quaddicted.com/files/mirrors/ftp.planetquake.com/ikq/
 * https://www.moddb.com/mods/air-quake/downloads/airquake-103
 * https://github.com/hemebond/airquake
-
+* Review: [http://www.public.usit.net/jerwin/airquake.html](https://web.archive.org/web/19981205074930/http://www.public.usit.net/jerwin/airquake.html) (archived)
 
 
