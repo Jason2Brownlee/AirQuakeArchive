@@ -49,7 +49,7 @@ Release Date | File | Description
 199712?? | aqsource.zip ([txt](bin/aqsource.txt)) | v1.01 Source
 19971219 | [airq102.zip](bin/airq102.zip) ([txt](bin/airq102.txt)) | v1.02
 199712?? | aqsource.zip | v1.02 Source
-19991018 | [airq103.zip](bin/airq103.zip) ([txt](bin/airq103.txt)) | v1.03p
+19991018 | [airq103p.zip](bin/airq103p.zip) ([txt](bin/airq103p.txt)) | v1.03p
 19991018 | [aqsource.zip](bin/aqsource.zip) | v1.03 Source
 
 
