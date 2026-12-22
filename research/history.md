@@ -741,6 +741,15 @@ Listed:
 
 Released as `airq103p.zip`.
 
+Listed:
+
+```text
+[TXT] airq103p.txt            18-Oct-1999 20:55    24k
+[   ] airq103p.zip            18-Oct-1999 20:56   175k
+```
+
+-- [http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/](https://web.archive.org/web/20030131003553/http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/) (archived)
+
 Contents:
 
 ```text
@@ -751,6 +760,14 @@ Contents:
 ## v1.03 Source
 
 Released as `aqsource.zip`.
+
+Listed:
+
+```text
+[   ] aqsource.zip            18-Oct-1999 21:11   147k
+```
+
+-- [http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/](https://web.archive.org/web/20030131003553/http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ikq/) (archived)
 
 Contents of `aqsource.zip`:
 
