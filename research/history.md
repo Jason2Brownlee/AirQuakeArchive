@@ -79,6 +79,18 @@ Released as `airq019.zip`.
 
 Released as `airq020.zip`.
 
+## Test Build 20 Altprogs
+
+Released as `altprogs.zip`.
+
+Contains:
+
+```text
+-rw-rw-r--  0 0      0      383308 27 Sep  1997 PROGS.DAT
+-rw-rw-r--  0 0      0         619 27 Sep  1997 ALTPROGS.TXT
+-rw-rw-r--  0 0      0       33554 26 Sep  1997 CHOP1.WAV
+```
+
 ## Test Build 21
 
 Released as `airq021.zip`.
