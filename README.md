@@ -19,15 +19,15 @@ Chronological list of official releases in [bin/](bin/) including date, filename
 Release Date | File | Description
 --- | --- | ---
 19970726 | [airq005.zip](bin/airq005.zip) | Test Build 5
-19970803 | [airq007.zip](bin/airq007.zip) ([txt](bin/airq007.xt)) | Test Build 7
-19970818 | [airq009.zip](bin/airq009.zip) ([txt](bin/airq009.xt)) | Test Build 9
+19970803 | [airq007.zip](bin/airq007.zip) ([txt](bin/airq007.txt)) | Test Build 7
+19970818 | [airq009.zip](bin/airq009.zip) ([txt](bin/airq009.txt)) | Test Build 9
 1997???? | airq016.zip | Test Build 16
 1997???? | airq017.zip | Test Build 17
 19970917 | airq018.zip | Test Build 18
 19970922 | airq019.zip | Test Build 19
 19970925 | airq020.zip | Test Build 20
 19970927 | [altprogs.zip](bin/altprogs.zip) | Test Build 20 AltProgs (update)
-19970926 | [airsay.rc](bin/airsay.rc)<br>[airsay.txt](bin/airsay.txt) | Updated Air Say
+19970926 | [airsay.rc](bin/airsay.rc) ([txt](bin/airsay.txt)) | Updated Air Say
 19970928 | airquwad.zip | Texture Wad (v1)
 19970930 | airq021.zip<br>[airq021_repack.zip](bin/airq021_repack.zip) | Test Build 21
 1997???? | airq022.zip | Test Build 22
