@@ -578,7 +578,7 @@ ikeranen@raita.oulu.fi
 http://www.planetquake.com/ikq/airquake.htm
 ```
 
-I suspect that version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat` pn November 30.
+I suspect that version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat` on November 30.
 
 Release announcements on BluesNews, Redwoods, and ShugaShack for v1.00 were all around November 30 to December 01, likely for the v1.00a release.
 
@@ -766,7 +766,7 @@ Contents:
 
 Released as `aqsource.zip`.
 
-The v1.02 source and v1.03 source appear to have been released with the same `aqsource.zip` filename.
+The v1.01, v1.02, and v1.03 source appear to have been released with the same `aqsource.zip` filename.
 
 Listed:
 
@@ -830,7 +830,7 @@ drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
 
 Released as `aqsource.zip`.
 
-The v1.01 source and v1.03 source appear to have been released with the same `aqsource.zip` filename.
+The v1.01, v1.02, and v1.03 source appear to have been released with the same `aqsource.zip` filename.
 
 Listed:
 
@@ -861,9 +861,31 @@ Contents:
 -rw-rw-r--  0 0      0       24467 18 Oct  1999 AIRQUAKE.TXT
 ```
 
+Readme header:
+
+```text
+AIRQUAKE 1.03 (10/18/1999)
+by Iikka Keranen
+fingers@mail.planetquake.com
+http://www.planetquake.com/ikq/airquake.htm
+...
+```
+
+Changelog:
+
+```text
+**WHAT'S NEW (since 1.02)
+
+- Fixed the bug with fatally mixed-up player starts (hopefully).
+- Added "strafe" for the hovercraft (similar to the chopper... nice for sharp turns).
+- Added chassis control for ground vehicles (uses the roll/strafe keys).
+```
+
 ## v1.03 Source
 
 Released as `aqsource.zip`.
+
+The v1.01, v1.02, and v1.03 source appear to have been released with the same `aqsource.zip` filename.
 
 Listed:
 
@@ -935,6 +957,19 @@ Contents of `aqsource.zip`:
 -rw-rw-r--  0 0      0       17937 20 Nov  1997 WEAPONS.QC
 -rw-rw-r--  0 0      0       19459 30 Nov  1997 WORLD.QC
 -rw-rw-r--  0 0      0        6394 19 Dec  1998 AAG.QC
+```
+
+Readme header:
+
+```text
+AirQuake 1.03 source code
+
+copyright 1997-1999 Iikka Keranen
+fingers@mail.planetquake.com
+
+Any commercial use or distribution is prohibited, and no tech support is provided.
+Original Quake QC source code is copyright id software.
+...
 ```
 
 ## References
