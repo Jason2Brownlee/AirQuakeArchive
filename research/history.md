@@ -578,9 +578,11 @@ ikeranen@raita.oulu.fi
 http://www.planetquake.com/ikq/airquake.htm
 ```
 
-I suspect that version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat`.
+I suspect that version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat` pn November 30.
 
 Release announcements on BluesNews, Redwoods, and ShugaShack for v1.00 were all around November 30 to December 01, likely for the v1.00a release.
+
+Timestamps in the updated `airq100.zip` do show some files changes November 09 and some November 20. It is plausible that the release was either of these dates, likely the claimed November 09 date from the readme.
 
 
 ## AirQuake Level Sources (Maps)
