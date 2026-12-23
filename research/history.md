@@ -809,7 +809,7 @@ Changelog:
 ```
 
 
-## AirQuake Level Sources (Maps)
+## AirQuake Levels (.map files)
 
 Released as `airmaps.zip`.
 
@@ -849,9 +849,12 @@ Iikka KerÑnen
 ikeranen@raita.oulu.fi
 ```
 
-## AirQuake Levels
+## AirQuake Levels (.bsp files)
 
 Released as `airlv1.zip`.
+
+These compiled maps (BSPs) were released 10 days after the uncompiled MAP files. It is possible that this is a re-release of compiled map files and that there was a release of these files at the same time as the .map files on November 20. Just a conjecture at this point. Or maybe they are just a standalone release/update to the BSPs.
+
 
 Listed:
 
