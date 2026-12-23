@@ -285,6 +285,8 @@ Links:
 
 -- [http://www.shugashack.com/archives/o4_s29.htm](https://web.archive.org/web/20000816012449/http://www.shugashack.com/archives/o4_s29.htm)
 
+This release was located on a CD and was repackaged.
+
 Contents:
 
 ```text
@@ -296,6 +298,29 @@ Contents:
 -rw-r--r--@ 1 jasonb  staff  8256813 30 Sep  1997 PAK0.PAK
 -rw-r--r--@ 1 jasonb  staff      345 15 Sep  1997 QUAKE.RC
 -rw-r--r--@ 1 jasonb  staff    12834 29 Sep  1997 SPECS.TXT
+```
+
+Readme header:
+
+```text
+AIRQUAKE test build 21 (9/30/1997)
+aka. NO SMALL PEOPLE RUNNING AROUND, STUPID!
+by Iikka KerÑnen
+ikeranen@raita.oulu.fi
+http://www.planetquake.com/ikq/airquake.htm
+...
+```
+
+Changelog:
+
+```text
+**WHAT'S NEW (since test 20)
+
+- Better hovercraft movements.
+- Hopefully removed the "ghost vehicle" bug on dedicated servers.
+- Some lag optimizations... Reduced "lava balls" in explosions in DM etc.
+- CTF-style capture missions in teamplay DM (so far aircity map only).
+- Improved aircity map graphically as well...
 ```
 
 ## Test Build 22
@@ -424,6 +449,8 @@ Links:
 
 -- https://www.bluesnews.com/s/229265/new-airquake
 
+This version was located on a CD and was repackaged. It may be Test Build 24 combined with one of the 24 updates (a, b, p) give the October 21 timestamps for some of the files.
+
 Contents:
 
 ```text
@@ -444,6 +471,41 @@ drwxrwxr-x@ 6 jasonb  staff      192 22 Dec 09:50 MAPS
 -rw-rw-r--@ 1 jasonb  staff      325 16 Sep  1997 QUAKE.RC
 -rw-rw-r--@ 1 jasonb  staff    15288 21 Oct  1997 SPECS.TXT
 ```
+
+Readme header:
+
+```text
+AIRQUAKE test build 24 (10/20/1997)
+by Iikka KerÑnen
+ikeranen@raita.oulu.fi
+http://www.planetquake.com/ikq/airquake.htm
+...
+```
+
+Changelog:
+
+```text
+**WHAT'S NEW (since test 23)
+
+- Added Paveways for Stealth Fighter
+- Added AMRAAMs for Dogfighter
+- Fixed all non-existant bugs :)
+- Started making airport control. (This release is for TESTING it)
+- Made better radar messages.
+- CHANGED SOME IMPORTANT MAP FEATURES. Read specs.txt if you're making maps!
+- Some AI for planes.
+- Started making warning light code using the armor icons:
+  green armor: radar is locked into you
+  yellow     : incoming missile
+  red        : both
+  (These will be replaced by warning lights when I do a new status bar)
+
+This update is not very big. There'll be more stuff soon... But I have to
+try out the new things like radar messages and airport control in teamplay.
+You'll have to download this version to play on a server running this version
+due to the new weapon models. Also, all maps had to be modified a bit. :-/
+```
+
 
 ## Test Build 24a (fix)
 
@@ -534,6 +596,36 @@ Links:
 
 -- [http://www.shugashack.com/archives/n15_n9.htm](https://web.archive.org/web/20000816012348/http://www.shugashack.com/archives/n15_n9.htm)
 
+Readme header:
+
+```text
+AIRQUAKE test build 25 (11/9/1997)
+by Iikka Ker„nen
+ikeranen@raita.oulu.fi
+http://www.planetquake.com/ikq/airquake.htm
+...
+```
+
+Changelog:
+
+```text
+**WHAT'S NEW (since test 24)
+
+- Made some more single player enemies in Air2.
+- Replaced teamplay plasma turrets in Air2 with machine guns...
+- Made defence turret code more "proof" to avoid not respawning in TeamDM.
+- New models for the Dogfighter.
+- Enemy tanks can now attack buildings. (e.g. your HQ in Air2)
+- Targeting system improved: now will lock into enemy even if a friendly
+unit is in between.
+- Stealth's health reduced.. Now 2 sidewinders are enough.
+- Autocannons changed. Only shoots one visible tracer per 4 bullets, this
+allows higher fire rates for some vehicles, and reduces lag.
+- Added possibility to lock ground vehicles' turrets into units by pressing
+  E key while having a weapon lock...
+- Added "Quick start" section below, and another demo.
+```
+
 ## Texture Wad (v2)
 
 Released as `airquwad.zip`, the same filename as previous release.
@@ -565,6 +657,14 @@ Contents:
 -rw-rw-r--  0 0      0         600  7 Oct  1997 AIRQUWAD.TXT
 ```
 
+Readme header:
+
+```text
+This is the AirQuake texture wad by Iikka KerÑnen, 1997.
+Updated 10/7/1997 (2nd release)
+...
+```
+
 ## v1.00
 
 Released as `airq100.zip`.
@@ -583,6 +683,36 @@ I suspect that version 1.00a re-released an updated `airq100.zip` (same filename
 Release announcements on BluesNews, Redwoods, and ShugaShack for v1.00 were all around November 30 to December 01, likely for the v1.00a release.
 
 Timestamps in the updated `airq100.zip` do show some files changes November 09 and some November 20. It is plausible that the release was either of these dates, likely the claimed November 09 date from the readme.
+
+Changelog:
+
+```text
+**WHAT'S NEW (since test 25)
+
+- I put the number 1.00 at the top. This is because the TC is not changing
+  a lot anymore. I will probably release 1.01 and 1.02 if I find bugs to
+  fix, but otherwise it's just short of levels. I'll do more levels and
+  maybe release them separately to reduce download times. (Same for revised
+  versions of air2-3 and aircity)
+- Thus, the levels have been removed from this pack. Download the level
+  pack separately if this is your first download of AirQuake.
+- Added different armour types to units. Now the vulcan is not that useful
+  against tanks (in DM), yet it still kills humvees quickly. In single player
+  the enemies haven't been added armour for playability reasons.
+- Added remote server admin menu. You can set up a password on the command
+  line and then in the game type it in and /kick other players. :-)
+- Added SPEECH. See the first demo. The speech samples are made by Fullmoon
+  Maddness crew, as is the airsay.rc that is used for controlling the voice
+  (and text) messages. (Read airsay.txt)
+- The radars shouldn't stick into targets like sometimes before...
+- A-10's GAU cannon fire rate upped.
+- Plasma explosion colour changed.
+- AI Tanks don't chase air enemies anymore if they have a moving path...
+- Added strafe/roll buttons and bound them to A and D. (left/right look are
+  not bound anymore, yet they still exist). Strafe buttons are not recommended
+  in deathmatch, Quake doesn't like press-and-hold buttons.
+- Probably some other changes I can't remember.
+```
 
 
 ## AirQuake Level Sources (Maps)
@@ -638,7 +768,9 @@ Contents of `PAK1.PAK`
 
 ## v1.00a
 
-Released as `airq100a.zip`.
+Released as `airq100a.zip` and `airq100.zip`.
+
+Note that `airq100.zip` has the same filename as the v1.00 release. We are renaming the `airq100.zip` release as `airq100_update.zip` in this archive.
 
 Listed:
 
@@ -717,6 +849,8 @@ Contents of `airq100.zip`:
 -rw-rw-r--  0 0      0          21 15 Oct  1997 MAP03.CFG
 -rw-rw-r--  0 0      0        5368 20 Nov  1997 AIRSAY.RC
 ```
+
+The `AIRQUAKE.TXT` timestamp was updated, but the header and changelog still reference the v1.00 release.
 
 ## v1.01
 
@@ -824,6 +958,31 @@ drwxrwxr-x  0 0      0           0 13 Dec  1998 MAPS/
 -rw-rw-r--  0 0      0          64 19 Dec  1998 aq95.bat
 -rw-rw-r--  0 0      0          66 19 Dec  1998 aq.bat
 -rw-rw-r--  0 0      0          69 19 Dec  1998 waq.bat
+```
+
+Readme header:
+
+```text
+AIRQUAKE 1.02 (12/19/1998)
+by Iikka Keranen
+iikka@ionstorm.com
+http://www.planetquake.com/ikq/airquake.htm
+...
+```
+
+Changelog:
+
+```text
+**WHAT'S NEW (since 1.01)
+
+- Finally removed the weapons locking into buildings in regular DM mode
+- Made the defence turrets player-controllable to refine teamplay balance
+- Moved throttle controls to W and S in autoexec.cfg to make it easier to
+  control the vehicles.
+- Refined the movement code to make the controls more responsive & easy
+- Reduced lag caused by the tracer only autocannons on some vehicles
+- Fixed players starting from teamplay starts in regular DM
+- Possibly some other changes.
 ```
 
 ## v1.02 Source
