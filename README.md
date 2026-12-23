@@ -19,7 +19,9 @@ Chronological list of official releases in [bin/](bin/) including date, filename
 Release Date | File | Description
 --- | --- | ---
 19970726 | [airq005.zip](bin/airq005.zip) | Test Build 5
+19970??? | airq006.zip | Test Build 6
 19970803 | [airq007.zip](bin/airq007.zip) ([txt](bin/airq007.txt)) | Test Build 7
+19970??? | airq008.zip | Test Build 8
 19970818 | [airq009.zip](bin/airq009.zip) ([txt](bin/airq009.txt)) | Test Build 9
 19970908 | airq016.zip | Test Build 16
 19970910 | airq017.zip | Test Build 17
@@ -42,7 +44,7 @@ Release Date | File | Description
 19971023 | airq024b.zip | Test Build 24b (fix)
 19971109 | airq025.zip ([txt](bin/airq025.txt)) | Test Build 25
 19971120 | airq100.zip ([txt](bin/airq100.txt)) | v1.00
-19971128 | [airmaps.zip](bin/airmaps.zip) | AirQuake Level Sources (maps)
+19971120 | [airmaps.zip](bin/airmaps.zip) | AirQuake Level Sources (maps)
 19971130 | [airlv1.zip](bin/airlv1.zip) | AirQuake Levels
 19971130 | [airq100a.zip](bin/airq100a.zip)<br>[airq100.zip](bin/airq100_update.zip) (update) | v1.00a
 19971220 | [airq101.zip](bin/airq101.zip) | v1.01

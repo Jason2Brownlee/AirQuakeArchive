@@ -22,6 +22,22 @@ Contents:
 -rw-rw-r--  0 0      0     1845393 26 Jul  1997 PAK0.PAK
 ```
 
+Readme header:
+
+```text
+AIRQUAKE test build 5 (7/15/1997)
+by Iikka KerÑnen
+ikeranen@raita.oulu.fi
+http://www.student.oulu.fi/~ikeranen/quake/
+...
+```
+
+## Test Build 6
+
+Very little evidence, mentioned in the changelog for Test Build 7.
+
+Probably released as `airq006.zip`.
+
 ## Test Build 7
 
 Released as `airq007.zip`.
@@ -46,6 +62,39 @@ Contents:
 -rw-rw-r--  0 0      0         590 31 Jul  1997 AUTOEXEC.CFG
 ```
 
+Readme header:
+
+```text
+AIRQUAKE test build 7 (8/3/1997)
+by Iikka Ker„nen
+ikeranen@raita.oulu.fi
+http://www.student.oulu.fi/~ikeranen/quake/
+...
+```
+
+Changelog:
+
+```text
+WHAT'S NEW (since test 6)
+
+- Added SAM (surface-air missile) launchers and Anti-aircraft guns that
+  can actually hit you. The AA guns can lead! Both of these use the same
+  models, which will change; and their skins are unfinished. If you want
+  to draw skins, contact me...
+- Fixed some misconveniences, like a misspelling in "obituaries" and the
+  targeting box bug (now it's removed in the crash).
+- Recorded a DM demo. It's very big, so it's in a separate file.
+- Removed the single player demo from the pak. If you want to see a demo,
+  download that DM demo...
+```
+
+## Test Build 8
+
+Very little evidence, mentioned in the changelog for Test Build 9.
+
+Probably released as `airq008.zip`.
+
+
 ## Test Build 9
 
 Released as `airq009.zip`.
@@ -57,6 +106,30 @@ Contents:
 -rw-rw-r--  0 0      0        9560 17 Aug  1997 AIRQUAKE.TXT
 -rw-rw-r--  0 0      0        7040 17 Aug  1997 SPECS.TXT
 -rw-rw-r--  0 0      0         590 15 Aug  1997 AUTOEXEC.CFG
+```
+
+Readme header:
+
+```text
+AIRQUAKE test build 9 (8/17/1997)
+by Iikka Ker„nen
+ikeranen@raita.oulu.fi
+http://www.student.oulu.fi/~ikeranen/quake/
+...
+```
+
+Changelog:
+
+```text
+**WHAT'S NEW (since test 8)
+
+- Now three planes, selectable before each respawn. (Player starts can be
+  also given "style" variable to force a plane if the level needs that..)
+- Added flares against missiles (50% change)
+- The planes can now do sort of loops... Actually more like vertical rolls,
+  anyway it should help you to turn 180 degrees in narrow places.
+- Made the missile AI capable of loops too. (Now you can hit something with
+  a maverick launched horizontally at high altitude above the target)
 ```
 
 ## Test Build 16
@@ -178,7 +251,7 @@ Links:
 
 -- https://www.bluesnews.com/s/228939/new-airquake
 
-## Test Build 20 Altprogs
+## Test Build 20 Altprogs (fix)
 
 Released as `altprogs.zip`.
 
@@ -196,6 +269,25 @@ Contains:
 -rw-rw-r--  0 0      0      383308 27 Sep  1997 PROGS.DAT
 -rw-rw-r--  0 0      0         619 27 Sep  1997 ALTPROGS.TXT
 -rw-rw-r--  0 0      0       33554 26 Sep  1997 CHOP1.WAV
+```
+
+Readme:
+
+```text
+This is the new progs.dat for airquake test 20. It hopefully fixes following
+problems:
+
+- The hover was bobbing up and down ridiculously.. No more. Now you can get
+  under a bridge in aircity if you use 25% throttle.
+- It was leaving empty tanks and targeting boxes in the level if a player
+  disconnected from a dedicated server. (??)  Now it _should_ check every
+  second if there's an ownerless entity that should have an owner. I have
+  not had a chance to try it out over net yet.
+
+Also included is a wav file. Place it into airquake/progs/ directory. It
+adds engine sound for the helicopter.
+
+Iikka
 ```
 
 ## Air Say
@@ -360,6 +452,45 @@ Mentioned on VoodooExtreme:
 > Looks like Blue from Blue's has come back from his fishing trip eh? Not during Shark Week too. I am appalled:). Anyway the king of the Quaker's has just spoken of the new AirQuake TC having been released. You can get the weird but funky TC from him or just go to the AirQuake TC Site.
 
 -- [http://www.voodooextreme.com/newsarc/oldnews23.html](https://web.archive.org/web/19980202020744/http://www.voodooextreme.com/newsarc/oldnews23.html)
+
+## Texture Wad (v2)
+
+Released as `airquwad.zip`, the same filename as previous release.
+
+Listed:
+
+```text
+[CMP]
+ airquwad.zip           08-Oct-1997 02:41   120k
+```
+
+-- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
+Mentioned on AirQuake News:
+
+> (10/8)\
+> The current airquake texture wad is now downloadable here.
+
+Links:
+
+* ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airquwad.zip
+
+-- [http://planetquake.com/ikq/aqolnews.htm](https://web.archive.org/web/19980218123339/http://planetquake.com/ikq/aqolnews.htm)
+
+Contents:
+
+```text
+-rw-rw-r--  0 0      0      427436  6 Oct  1997 AIRQUAKE.WAD
+-rw-rw-r--  0 0      0         600  7 Oct  1997 AIRQUWAD.TXT
+```
+
+Readme header:
+
+```text
+This is the AirQuake texture wad by Iikka KerÑnen, 1997.
+Updated 10/7/1997 (2nd release)
+...
+```
 
 ## Test Build 23
 
@@ -626,45 +757,6 @@ allows higher fire rates for some vehicles, and reduces lag.
 - Added "Quick start" section below, and another demo.
 ```
 
-## Texture Wad (v2)
-
-Released as `airquwad.zip`, the same filename as previous release.
-
-Listed:
-
-```text
-[CMP]
- airquwad.zip           08-Oct-1997 02:41   120k
-```
-
--- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
-
-Mentioned on AirQuake News:
-
-> (10/8)\
-> The current airquake texture wad is now downloadable here.
-
-Links:
-
-* ftp://ftp.cdrom.com/pub/idgames2/planetquake/ikq/airquwad.zip
-
--- [http://planetquake.com/ikq/aqolnews.htm](https://web.archive.org/web/19980218123339/http://planetquake.com/ikq/aqolnews.htm)
-
-Contents:
-
-```text
--rw-rw-r--  0 0      0      427436  6 Oct  1997 AIRQUAKE.WAD
--rw-rw-r--  0 0      0         600  7 Oct  1997 AIRQUWAD.TXT
-```
-
-Readme header:
-
-```text
-This is the AirQuake texture wad by Iikka KerÑnen, 1997.
-Updated 10/7/1997 (2nd release)
-...
-```
-
 ## v1.00
 
 Released as `airq100.zip`.
@@ -740,6 +832,22 @@ Contents:
 -rw-rw-r--  0 0      0      153379 25 Nov  1997 AIR4.MAP
 ```
 
+Readme:
+
+```text
+AIRMAPS.ZIP: AirQuake .map files.
+
+These files are released only to help developing AirQuake levels. You may not
+use them for anything else than learning how to make AirQuake entities, and
+copying certain brush groups such as the aircraft carrier into your own
+AirQuake levels.
+
+It is forbidden to distribute this zip elsewhere than on AirQuake homepage:
+http://www.planetquake.com/ikq/airquake.htm and subpages.
+
+Iikka KerÑnen
+ikeranen@raita.oulu.fi
+```
 
 ## AirQuake Levels
 
@@ -748,7 +856,7 @@ Released as `airlv1.zip`.
 Listed:
 
 ```text
- airlv1.zip             30-Nov-1997 11:32   1.2M
+airlv1.zip             30-Nov-1997 11:32   1.2M
 ```
 
 -- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
