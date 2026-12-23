@@ -669,7 +669,7 @@ Updated 10/7/1997 (2nd release)
 
 Released as `airq100.zip`.
 
-The readme suggests the release was November 9th:
+The readme suggests the release was November 09, matching the Test Build 25 release, suggesting the readme release date was not updated:
 
 ```text
 AIRQUAKE 1.00 (11/9/1997)
@@ -678,11 +678,13 @@ ikeranen@raita.oulu.fi
 http://www.planetquake.com/ikq/airquake.htm
 ```
 
-I suspect that version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat` on November 30.
+We have evidence that version 1.00a was re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat` on November 30.
 
 Release announcements on BluesNews, Redwoods, and ShugaShack for v1.00 were all around November 30 to December 01, likely for the v1.00a release.
 
-Timestamps in the updated `airq100.zip` do show some files changes November 09 and some November 20. It is plausible that the release was either of these dates, likely the claimed November 09 date from the readme.
+Timestamps in the updated `airq100.zip` do show some files changes November 09 and some November 20.
+
+It is plausable that the release was November 20.
 
 Changelog:
 

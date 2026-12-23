@@ -41,7 +41,7 @@ Release Date | File | Description
 19971023 | airq024b.zip | Test Build 24b (fix)
 19971109 | airq025.zip ([txt](bin/airq025.txt)) | Test Build 25
 19971008 | [airquwad.zip](bin/airquwad.zip) | Texture Wad (v2)
-19971109 | airq100.zip ([txt](bin/airq100.txt)) | v1.00
+19971120 | airq100.zip ([txt](bin/airq100.txt)) | v1.00
 19971128 | [airmaps.zip](bin/airmaps.zip) | AirQuake Level Sources (maps)
 19971130 | [airlv1.zip](bin/airlv1.zip) | AirQuake Levels
 19971130 | [airq100a.zip](bin/airq100a.zip)<br>[airq100.zip](bin/airq100_update.zip) (update) | v1.00a
