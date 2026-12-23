@@ -569,32 +569,18 @@ Contents:
 
 Released as `airq100.zip`.
 
-The version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat`.
+The readme suggests the release was November 9th:
 
-Mentioned on Redwoods News:
+```text
+AIRQUAKE 1.00 (11/9/1997)
+by Iikka Ker„nen
+ikeranen@raita.oulu.fi
+http://www.planetquake.com/ikq/airquake.htm
+```
 
-> December 1, 1997
->
-> AirQuake 1.0 Released\
-> Wow, can't believe it's already December. By the way, the U2 concert rocket on Friday. Traffic sucked, but a snafu ended up getting us better seats on the floor, so I was happy. Anyway, I saw on Blue's that AirQuake version 1.00 has been released. This is one that I intend to try out soon, as I hear it's pretty cool.
+I suspect that version 1.00a re-released an updated `airq100.zip` (same filename) with the new `prodgs.dat`.
 
-Links:
-
-* http://www.planetquake.com/ikq/airquake.htm
-
--- [http://redwood.stomped.com/1297.html](https://web.archive.org/web/20010303004714/http://redwood.stomped.com/1297.html)
-
-Mentioned on ShugaShack:
-
-> Sunday, November 30  2:22pm\
-> AirQuake v1.0\
-> Here ya go, AirQuake has finally hit version 1.0. Check out the homepage and download your copy of what is probably one of the top quality TC's out there.
-
-Links:
-
-* http://www.planetquake.com/ikq/airquake.htm
-
--- [http://shugashack.com/archives/n30_n23.htm](https://web.archive.org/web/19991002220110/http://shugashack.com/archives/n30_n23.htm)
+Release announcements on BluesNews, Redwoods, and ShugaShack for v1.00 were all around November 30 to December 01, likely for the v1.00a release.
 
 
 ## AirQuake Level Sources (Maps)
@@ -676,6 +662,31 @@ Links:
 * https://www.bluesnews.com/files/patches/tcs/airlv1.zip
 
 -- https://www.bluesnews.com/s/229832/airquake-1-0-fix
+
+Mentioned on Redwoods News:
+
+> December 1, 1997
+>
+> AirQuake 1.0 Released\
+> Wow, can't believe it's already December. By the way, the U2 concert rocket on Friday. Traffic sucked, but a snafu ended up getting us better seats on the floor, so I was happy. Anyway, I saw on Blue's that AirQuake version 1.00 has been released. This is one that I intend to try out soon, as I hear it's pretty cool.
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://redwood.stomped.com/1297.html](https://web.archive.org/web/20010303004714/http://redwood.stomped.com/1297.html)
+
+Mentioned on ShugaShack:
+
+> Sunday, November 30  2:22pm\
+> AirQuake v1.0\
+> Here ya go, AirQuake has finally hit version 1.0. Check out the homepage and download your copy of what is probably one of the top quality TC's out there.
+
+Links:
+
+* http://www.planetquake.com/ikq/airquake.htm
+
+-- [http://shugashack.com/archives/n30_n23.htm](https://web.archive.org/web/19991002220110/http://shugashack.com/archives/n30_n23.htm)
 
 
 Contents of `airq100a.zip`:
