@@ -545,7 +545,6 @@ Listed:
 Listed on apajalista.net:
 
 ```text
-
 Id	74208
 File	AIRQ022.ZIP
 MBnet size	2278311
@@ -694,6 +693,30 @@ Links:
 * http://www.planetquake.com/ikq/airquake.htm
 
 -- https://www.bluesnews.com/s/229210/airquake-fix-fix
+
+Listed on apajalista.net:
+
+```text
+Id	73437
+File	AIRQ023B.ZIP
+MBnet size	3364695
+Download file size	-
+MBnet-pvm.	18.10.1997
+...
+Description
+AIRQUAKE test build 23B by Iikka Keränen
+. This is a "total
+conversion" with players replaced by fighter
+planes and other military vehicles, and
+monsters replaced by similar vehicles or
+ground artillery. Since this also means all
+the maps need to be done specifically for
+AirQuake, it is a very total conversion
+indeed.
+```
+
+-- https://www.apajalista.net/id?id=73437
+
 
 ## Test Build 24
 
