@@ -1253,4 +1253,6 @@ Original Quake QC source code is copyright id software.
 * https://frag-net.com/mod_quake_airquake.html
 * [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 * Review: [http://www.planetquake.com/qca/reviews/patch156.htm](https://web.archive.org/web/19991008054842/http://www.planetquake.com/qca/reviews/patch156.htm) (archived)
+* [http://quake.ccl.ru/air/down_air.htm](https://web.archive.org/web/20001030195429fw_/http://quake.ccl.ru/air/down_air.htm) (archived)
+* [http://quake.perm.ru/](https://web.archive.org/web/20000304080849/http://quake.perm.ru/) (archived)
 
