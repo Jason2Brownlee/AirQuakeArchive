@@ -90,9 +90,26 @@ WHAT'S NEW (since test 6)
 
 ## Test Build 8
 
-Very little evidence, mentioned in the changelog for Test Build 9.
+Released as `airq008.zip`.
 
-Probably released as `airq008.zip`.
+Listed on apajalista.net:
+
+```text
+Id	74153
+File	AIRQ008.ZIP
+MBnet size	383399
+Download file size	-
+MBnet-pvm.	05.09.1997
+...
+Description
+AIRQUAKE test build 8 by Iikka Keränen. This
+will be a "total conversion" with players
+replaced by fighter planes, and monsters
+replaced by something that can damage/kill a
+plane.
+```
+
+-- https://www.apajalista.net/id?id=74153
 
 
 ## Test Build 9
@@ -132,6 +149,33 @@ Changelog:
   a maverick launched horizontally at high altitude above the target)
 ```
 
+## Test Build 14
+
+Released as `airq014.zip`.
+
+Listed on apajalista.net:
+
+```text
+Id	74154
+File	AIRQ014.ZIP
+MBnet size	603564
+Download file size	-
+MBnet date.	17.09.1997
+...
+Description
+AIRQUAKE test build 14 by Iikka Keränen
+. This is a "total
+conversion" with players replaced by fighters
+planes and other military vehicles, and
+monsters replaced by similar vehicles or
+ground artillery. Since this also means all
+the maps need to be done specifically for
+AirQuake, it is a very total conversion
+indeed.
+```
+
+-- https://www.apajalista.net/id?id=74154
+
 ## Test Build 16
 
 Released as `airq016.zip`.
@@ -158,6 +202,30 @@ Listed:
 
 -- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
 
+Listed on apajalista.net:
+
+```text
+Id	74155
+File	AIRQ017.ZIP
+MBnet size	1205434
+Download file size	-
+MBnet date.	18.09.1997
+...
+Description
+AIRQUAKE test build 17 by Iikka Keränen
+. This will be a
+"total conversion" with players replaced by
+fighter planes, and monsters replaced by
+something that can damage/kill a plane. Since
+this also means all the maps need to be done
+specifically for the patch, it will be a very
+total conversion indeed. Now with 5 airplanes
+1 helicopter and 2 ground vehicles!
+```
+
+-- https://www.apajalista.net/id?id=74155
+
+
 ## Test Build 18
 
 Released as `airq018.zip`.
@@ -180,7 +248,29 @@ Links:
 
 * http://planetquake.com/ikq/airquake.htm
 
--- https://www.bluesnews.com/s/228821/new-airquake
+-- https://www.apajalista.net/id?id=74156
+
+Listed on apajalista.net:
+
+```text
+Id	74156
+File	AIRQ018.ZIP
+MBnet size	1550324
+Download file size	-
+MBnet date.	02.10.1997
+...
+Description
+AIRQUAKE test build 18 by Ilkka Keränen
+. This is a "total
+conversion" with players replaced by fighters
+planes, and monsters replaced by something
+that can damage/kill a plane. Since this also
+specifically for the patch, it will be a very
+total conversion indeed. Now also a
+jeep/humvee!
+```
+
+-- https://www.apajalista.net/id?id=74155
 
 ## Test Build 19
 
@@ -377,6 +467,30 @@ Links:
 
 -- [http://www.shugashack.com/archives/o4_s29.htm](https://web.archive.org/web/20000816012449/http://www.shugashack.com/archives/o4_s29.htm)
 
+Listed on apajalista.net:
+
+```text
+
+Id	74207
+File	AIRQ021.ZIP
+MBnet size	2061117
+Download file size	-
+MBnet date.	October 10, 1997
+...
+Description
+AIRQUAKE test build 21 by Ilkka Keränen
+. This is a "total
+conversion" with players replaced by fighters
+planes, and monsters replaced by something
+that can damage/kill a plane. Since this also
+specifically for the patch, it will be a very
+total conversion indeed. Now with three
+levels, 6 Aircrafts and 4 ground vehicles.
+```
+
+-- https://www.apajalista.net/id?id=74207
+
+
 This release was located on a CD and was repackaged.
 
 Contents:
@@ -427,6 +541,31 @@ Listed:
 ```
 
 -- [http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/](https://web.archive.org/web/19990128072659/http://ftp.gamers.org/pub/games/idgames2/planetquake/ikq/) (archived)
+
+Listed on apajalista.net:
+
+```text
+
+Id	74208
+File	AIRQ022.ZIP
+MBnet size	2278311
+Download file size	-
+MBnet date.	October 18, 1997
+...
+Description
+AIRQUAKE test build 22 by Ilkka Keränen
+. This is a "total
+conversion" with players replaced by fighters
+planes and other military vehicles, and
+monsters replaced by similar vehicles or
+ground artillery. Since this also means all
+the maps need to be done specifically for
+AirQuake, it is a very total conversion
+indeed. 4 levels, 6 Aircrafts and 4 ground
+vehicles.
+```
+
+-- https://www.apajalista.net/id?id=74208
 
 ## Test Build 22a
 

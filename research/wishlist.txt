@@ -1,6 +1,9 @@
 # File Wishlist
 
 # confirmed
+airq006.zip
+airq008.zip
+airq014.zip
 airq016.zip
 airq017.zip
 airq018.zip
@@ -23,13 +26,10 @@ airq001.zip
 airq002.zip
 airq003.zip
 airq004.zip
-airq006.zip
-airq008.zip
 airq010.zip
 airq011.zip
 airq012.zip
 airq013.zip
-airq014.zip
 airq015.zip
 
 # readmes
